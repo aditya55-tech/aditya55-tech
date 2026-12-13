@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" font-family="Poppins, Arial, sans-serif">
+  <rect width="1440" height="900" fill="#03045E"/>
+  <g fill="none" stroke="#F5EE84" stroke-linecap="round">
+    <circle cx="1180" cy="160" r="90" stroke-width="2" stroke-dasharray="6 10" opacity=".5"/>
+    <path d="M120 450 h120 l30 -90 l40 200 l40 -260 l40 320 l40 -230 l40 120 l30 -60 h120" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M740 450 h80" stroke-width="10" stroke-dasharray="2 22"/>
+  </g>
+  <g transform="translate(860 300)">
+    <rect width="440" height="300" rx="28" fill="#FBF8CC"/>
+    <rect x="30" y="34" width="180" height="18" rx="9" fill="#03045E" opacity=".85"/>
+    <rect x="30" y="70" width="320" height="12" rx="6" fill="#03045E" opacity=".25"/>
+    <rect x="30" y="94" width="280" height="12" rx="6" fill="#03045E" opacity=".25"/>
+    <g transform="translate(30 140)">
+      <rect width="120" height="120" rx="18" fill="#F5EE84"/><text x="60" y="76" text-anchor="middle" font-size="44" font-weight="700" fill="#03045E">92</text>
+      <rect x="140" y="10" width="230" height="14" rx="7" fill="#03045E" opacity=".25"/>
+      <rect x="140" y="10" width="190" height="14" rx="7" fill="#03045E"/>
+      <rect x="140" y="50" width="230" height="14" rx="7" fill="#03045E" opacity=".25"/>
+      <rect x="140" y="50" width="150" height="14" rx="7" fill="#03045E"/>
+      <rect x="140" y="90" width="230" height="14" rx="7" fill="#03045E" opacity=".25"/>
+      <rect x="140" y="90" width="205" height="14" rx="7" fill="#03045E"/>
+    </g>
+  </g>
+  <g fill="#F5EE84"><path d="M210 170 h30 M225 155 v30" stroke="#F5EE84" stroke-width="6" stroke-linecap="round"/><path d="M260 210 h22 M271 199 v22" stroke="#F5EE84" stroke-width="5" stroke-linecap="round"/></g>
+  <text x="120" y="760" font-size="40" font-weight="700" fill="#FBF8CC">real-time voice · LLM scoring · AI content</text>
+</svg>

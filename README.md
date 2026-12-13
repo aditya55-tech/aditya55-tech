@@ -1,169 +1,117 @@
-# Hey there, Aditya here..!! 👋
+<p align="center">
+  <a href="https://aditya-singh-rosy.vercel.app"><img src="assets/hero.svg" width="100%" alt="Hello, I'm Aditya, Software Engineer based in Mumbai, India" /></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://aditya-singh-rosy.vercel.app"><img src="https://readme-typing-svg.demolab.com/?font=Poppins&weight=700&size=26&duration=2800&pause=900&color=E3B505&center=true&vCenter=true&width=720&height=50&lines=SDE+Intern+%40+Falkram;DevRel+Engineer+%40+ArQ+%C2%B7+NEAR+AI+India;MERN+%E2%80%A2+Java+%E2%80%A2+Spring+Boot;AIML+%E2%80%A2+Agentic+AI+%E2%80%A2+LLMs+%E2%80%A2+RAG;System+Design+%C2%B7+building+in+public" alt="SDE Intern @ Falkram · DevRel Engineer @ ArQ · MERN · Java · AIML · Agentic AI · LLMs · RAG · System Design" /></a>
+</p>
 
-  <!-- Typing Effect Banner -->
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=007ACC&center=true&vCenter=true&width=500&lines=Software+Engineer;Full-Stack+Developer;AI+%2F+ML+Enthusiast;ISTE+Chairperson" alt="Typing SVG" />
-  </a>
+<p align="center">
+  <a href="https://aditya-singh-rosy.vercel.app"><img src="assets/btn-portfolio.svg" height="50" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aditya-singh-7629a4328/"><img src="assets/btn-linkedin.svg" height="50" alt="LinkedIn" /></a>
+  <a href="mailto:adityasingh127713@gmail.com"><img src="assets/btn-email.svg" height="50" alt="Email" /></a>
+  <a href="https://leetcode.com/u/Singh55/"><img src="assets/btn-leetcode.svg" height="50" alt="LeetCode" /></a>
+  <a href="https://x.com/AdityaSing68343"><img src="assets/btn-x.svg" height="50" alt="X" /></a>
+  <a href="https://aditya-singh-rosy.vercel.app/Aditya_Singh_Resume.pdf"><img src="assets/btn-resume.svg" height="50" alt="Resume" /></a>
+</p>
 
-  <p>
-    <strong>Undergraduate IT Engineer @ Terna Engineering College</strong> · CGPA 9.33
-  </p>
+<br/>
 
-  <!-- Quick Badges -->
-  <a href="https://www.linkedin.com/in/aditya-singh-7629a4328/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:adityasingh12771@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://leetcode.com/u/Singh55/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
+<img src="assets/h-about.svg" height="80" alt="about." />
 
-  <br/>
+I'm an **Information Technology undergrad at Terna Engineering College** who loves turning ideas into software people actually use. Right now I'm a **Software Development Intern at Falkram**, shipping full-stack and AI features for real-time AI products, and a **DevRel Engineer at ArQ**, helping student builders across India ship on **NEAR AI** through workshops, cohorts and campus nodes.
 
-  <img src="https://img.shields.io/badge/Open%20to-SWE%20%2F%20SDE%20Internships-2ea44f?style=for-the-badge" alt="Open to Internships" />
-  <br/><br/>
+I build mostly with **Java / Spring Boot** and the **MERN** stack, and I'm going deep on **LLMs, RAG and agentic AI**. Teaching keeps me sharp: I've taught programming to **500+ students**, and as **ISTE Chairperson** I've led **25+ technical events** on campus.
 
-  <!-- Quick Nav -->
-  <a href="#-about-me">About</a> •
-  <a href="#-tech-stack--toolkit">Tech Stack</a> •
-  <a href="#-featured-projects">Projects</a> •
-  <a href="#-leadership--extracurriculars">Leadership</a> •
-  <a href="#-github-analytics">Stats</a>
+> 🎯 **Open to** SWE / SDE internships now · full-time from 2028 · freelance on the side<br/>
+> 📍 **Mumbai / Navi Mumbai** on-site · remote anywhere<br/>
+> 🎓 **B.E. Information Technology**, Terna Engineering College (2024 – 2028) · CGPA 8.78
 
-</div>
+<img src="assets/numbers.svg" width="100%" alt="8.78 CGPA · 500+ students taught · 25+ tech events led · 13 milestones" />
 
----
+<img src="assets/h-currently.svg" height="80" alt="currently." />
 
-## 💫 About Me
+<img src="assets/currently.svg" width="100%" alt="Software Development Intern @ Falkram · DevRel Engineer @ ArQ · Programming Analyst Intern @ Rege Dixit Science Academy · Open Source Contributor, Backend Services @ Elite Coders" />
 
-I'm an undergraduate Information Technology Engineer with a 9.33 CGPA. My core expertise spans production-grade enterprise backends built with **Java Spring Boot** and dynamic full-stack web applications built on the **MERN stack**.
+<img src="assets/h-stack.svg" height="80" alt="stack." />
 
-I'm currently pursuing an **Honours specialization in AI/ML** and exploring the frontiers of **Agentic AI**. Outside the classroom, I serve as **ISTE Chairperson**, where I help build an engineering culture on campus by organizing cross-institutional hackathons and technical seminars.
+<img src="assets/stack.svg" width="100%" alt="Java, Python, JavaScript, TypeScript, C++, Spring Boot, Node.js, Express, FastAPI, React, Next.js, MongoDB, MySQL, Docker, AWS, LLMs, RAG, Agentic AI" />
 
-- 🔭 **Currently building:** full-stack architectures and agentic AI systems
-- 🎯 **Currently seeking:** SWE / SDE internship opportunities
-- 🌱 **Currently learning:** agentic AI design patterns and workflows
-- 💬 **Ask me about:** Java, Spring Boot, React, Node.js, or ISTE events
-- ⚡ **Philosophy:** clean, maintainable code built on solid design patterns
+<img src="assets/h-work.svg" height="80" alt="work." />
 
----
-
-## 🛠️ Tech Stack & Toolkit
-
-<table width="100%">
-  <tr>
-    <td width="25%" valign="top"><strong>Languages</strong></td>
-    <td width="75%">
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-      <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top"><strong>Frameworks & Libraries</strong></td>
-    <td width="75%">
-      <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white" alt="Spring Boot" />
-      <img src="https://img.shields.io/badge/React.js-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
-      <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top"><strong>Databases</strong></td>
-    <td width="75%">
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top"><strong>AI & Specialized</strong></td>
-    <td width="75%">
-      <img src="https://img.shields.io/badge/AI%2FML-Brain-blue?style=for-the-badge" alt="AI/ML" />
-      <img src="https://img.shields.io/badge/Agentic_AI-Smart-purple?style=for-the-badge" alt="Agentic AI" />
-      <img src="https://img.shields.io/badge/DBMS%20%26%20OS-Data-grey?style=for-the-badge" alt="DBMS & OS" />
-    </td>
-  </tr>
-  <tr>
-    <td width="25%" valign="top"><strong>Tools & Version Control</strong></td>
-    <td width="75%">
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/falkram-realtime-ai.svg" width="100%" alt="Real-time AI products" />
+<h3>⚡ Real-time AI products @ Falkram</h3>
+Shipping full-stack and AI features for real-time AI products, from voice pipelines to LLM-powered scoring and AI-generated content.<br/><br/>
+<code>Python</code> <code>FastAPI</code> <code>React</code> <code>Next.js</code> <code>WebRTC</code> <code>LLMs</code>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/smarthealthhub.jpg" width="100%" alt="SmartHealthHub" />
+<h3>🏥 <a href="https://github.com/aditya55-tech/SmartHealthHub">SmartHealthHub</a></h3>
+A full-stack online pharmacy and healthcare platform with medicine ordering, prescriptions, refill reminders, payments and an admin dashboard.<br/><br/>
+<code>React</code> <code>Node.js</code> <code>Express</code> <code>MongoDB</code> <code>JWT</code> <code>Razorpay</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/virtual-banking-system.jpg" width="100%" alt="Virtual Banking System" />
+<h3>🏦 <a href="https://github.com/aditya55-tech/VBS">Virtual Banking System</a></h3>
+A Spring Boot banking app with secure login, fund transfers, a passbook, transaction history and an admin view, built on a clean MVC architecture.<br/><br/>
+<code>Java</code> <code>Spring Boot</code> <code>JPA</code> <code>MySQL</code> <code>REST APIs</code>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/sih-document-screening.svg" width="100%" alt="AI Fake Document Screening" />
+<h3>🛡️ AI Fake Document Screening (SIH)</h3>
+Leading a team building an AI system that flags forged identity documents using OCR, MRZ parsing, a rule engine and face verification.<br/><br/>
+<code>Python</code> <code>OCR</code> <code>MRZ</code> <code>ML</code> <code>Face Verification</code>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/projects/football-analytics.jpg" width="100%" alt="Football Performance Analytics" />
+<h3>⚽ <a href="https://github.com/aditya55-tech/Football-Analysis">Football Performance Analytics</a></h3>
+An interactive Streamlit dashboard that scores and compares players with per-90 attacking, passing and defensive metrics.<br/><br/>
+<code>Python</code> <code>Streamlit</code> <code>Pandas</code> <code>NumPy</code> <code>Plotly</code>
+</td>
+<td width="50%" valign="top">
+<img src="assets/projects/arq-near-builder-cohort.svg" width="100%" alt="ArQ x NEAR AI Builder Cohort" />
+<h3>🚀 ArQ × NEAR AI Builder Cohort</h3>
+Designing and running a 6-month builder cohort and a national network of campus nodes so students can ship real projects on NEAR AI.<br/><br/>
+<code>DevRel</code> <code>Program Design</code> <code>NEAR AI</code> <code>Community</code>
+</td>
+</tr>
 </table>
 
----
+<img src="assets/h-milestones.svg" height="80" alt="milestones." />
 
-## 💻 Featured Projects
+<img src="assets/milestones.svg" width="100%" alt="Milestones: IT Department Topper, hosted NEAR × ArQ at Devcon, hosted NEAR Builder Café, 1st prize national debate (ONGC), Class Representative, CRMD debate quarter-finalist, Revive debate winner, Ideation '25 at SIES, ideathon at FCRIT Vashi, ByteShow / IoT VisionX / AgentX finalist, Discover Deloitte" />
 
-### 🏦 Virtual Banking System (VBS)
-**Tech Stack:** `Java` `Spring Boot` `SQL` `REST APIs`
+<div align="right"><sub>📸 photos of every milestone live on <a href="https://aditya-singh-rosy.vercel.app/#milestones">my portfolio</a></sub></div>
 
-A full-stack virtual banking application handling core operations — account management, fund transfers, and transaction history — built on an MVC architecture with secure authentication and a structured relational schema.
+<img src="assets/h-activity.svg" height="80" alt="activity." />
 
-### 🏥 SmartHealthHub — Full-Stack Healthcare Management
-**Tech Stack:** `React.js` `Node.js` `Express.js` `MongoDB` `REST APIs`
+<p align="center">
+  <img src="assets/generated/activity.svg" width="100%" alt="Contribution activity over the last 31 days" />
+</p>
 
-A full-stack healthcare management platform supporting patient, doctor, and medicine management workflows — a responsive React client backed by a decoupled Node/Express API and structured MongoDB storage.
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=aditya55-tech&background=FBF8CC&border=111111&stroke=1D1E5C&ring=1D1E5C&fire=E3B505&currStreakNum=03045E&sideNums=03045E&currStreakLabel=1D1E5C&sideLabels=1D1E5C&dates=4A2C17&border_radius=24" width="70%" alt="GitHub streak stats" />
+</p>
 
----
+<img src="assets/h-contact.svg" height="80" alt="contact." />
 
-## 👥 Leadership & Extracurriculars
+<p align="center">
+  <a href="https://aditya-singh-rosy.vercel.app/#contact"><img src="assets/footer.svg" width="100%" alt="Let's build something together" /></a>
+</p>
 
-### 👔 Chairperson — ISTE Student Chapter
-*Terna Engineering College · 2024 – Present*
-- Led and managed technical events — workshops, hackathons, and seminars — coordinating with faculty and 100+ student participants
-- Drove chapter growth through strategic planning, sponsorship coordination, and inter-college collaboration
+<p align="center">
+  <a href="https://aditya-singh-rosy.vercel.app"><img src="assets/btn-portfolio.svg" height="50" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/aditya-singh-7629a4328/"><img src="assets/btn-linkedin.svg" height="50" alt="LinkedIn" /></a>
+  <a href="mailto:adityasingh127713@gmail.com"><img src="assets/btn-email.svg" height="50" alt="Email" /></a>
+</p>
 
-### 🎓 Class Representative (CR)
-*BE Information Technology · 2024 – Present*
-- Serve as the primary liaison between students and faculty, facilitating communication and resolving academic concerns
-
----
-
-## 🎖️ Highlights & Credentials
-
-- **Discover Deloitte:** Shortlisted for the competitive national-level Discover Deloitte program
-- **Hackathon Challenger:** Participated in and recognized at multiple ideathons and hackathons at college and inter-college levels
-- **Academic Excellence:** Consistent SGPA/CGPA of 9.33 in BE Information Technology (through Semester 4)
-- **Certifications:** Certified in Java Programming and Anthropic's Claude AI
-- **Internship Experience:** Python Programming, Machine Learning, and Full-Stack Development
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-  <!-- Streak Stats Card -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=aditya55-tech&theme=dracula&hide_border=true" alt="GitHub Streak" />
-
-  <br/><br/>
-
-  <!-- Dynamic Activity Graph -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=aditya55-tech&theme=dracula&hide_border=true&area=true" width="100%" alt="Activity Graph" />
-
-</div>
-
----
-
-<div align="center">
-  <h3>🤝 Let's Build Something Exceptional</h3>
-  <p>Open to collaborative systems development, internship opportunities, and forward-looking engineering paradigms.</p>
-
-  <a href="https://www.linkedin.com/in/aditya-singh-7629a4328/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:adityasingh12771@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-
-  <br/><br/>
-  <sub>⚡ Powered by Aditya Singh</sub>
-</div>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=aditya55-tech&label=profile%20views&color=03045e&style=flat-square" alt="profile views" />
+</p>
