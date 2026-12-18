@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://aditya-singh-rosy.vercel.app"><img src="assets/hero.svg" width="100%" alt="Aditya Singh · IT Undergrad | SDE Intern @ Falkram · MERN, Java, AIML, Agentic AI, LLMs, RAG, System Design" /></a>
+  <a href="https://aditya-singh-rosy.vercel.app"><img src="assets/hero.svg" width="100%" alt="Aditya Singh · IT Undergrad | SDE Intern @ Falkram | DevRel @ ArQ · MERN, Java, AIML, Agentic AI, LLMs, RAG, System Design" /></a>
 </p>
 
 <p align="center">
